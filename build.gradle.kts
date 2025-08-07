@@ -12,6 +12,7 @@ repositories {
     maven("https://repo.papermc.io/repository/maven-public/") {
         content { onlyForConfigurations("paperclip") }
     }
+    maven("https://papermc.io/repo/repository/maven-snapshots/")
 }
 
 dependencies {
@@ -49,6 +50,7 @@ subprojects {
         maven("https://ci.emc.gs/nexus/content/groups/aikar/")
         maven("https://repo.aikar.co/content/groups/aikar")
         maven("https://repo.md-5.net/content/repositories/releases/")
+        maven("https://papermc.io/repo/repository/maven-snapshots/")
         maven("https://hub.spigotmc.org/nexus/content/groups/public/")
         maven("https://jitpack.io")
         maven("https://repo.codemc.io/repository/maven-public/")
